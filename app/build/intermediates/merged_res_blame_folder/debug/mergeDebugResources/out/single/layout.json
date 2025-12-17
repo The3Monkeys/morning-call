@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "C:\\Users\\desmondchen\\.gradle\\daemon\\8.13\\com.morningcall.bcalarm.app-mergeDebugResources-47:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\desmondchen\\.gradle\\daemon\\8.13\\com.morningcall.bcalarm.app-main-50:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.morningcall.bcalarm.app-mergeDebugResources-47:/layout/activity_main.xml",
+        "source": "com.morningcall.bcalarm.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\desmondchen\\.gradle\\daemon\\8.13\\com.morningcall.bcalarm.app-mergeDebugResources-47:\\layout\\activity_alarm.xml",
+        "source": "C:\\Users\\desmondchen\\.gradle\\daemon\\8.13\\com.morningcall.bcalarm.app-main-50:\\layout\\activity_alarm.xml"
+    }
+]

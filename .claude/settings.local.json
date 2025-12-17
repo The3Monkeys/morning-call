@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tasklist)",
+      "Bash(findstr studio64)",
+      "Bash(./gradlew assembleDebug --info)",
+      "Bash(./gradlew clean)",
+      "Bash(./gradlew assembleDebug)",
+      "Bash(./gradlew assembleDebug -Pandroid.injected.signing.store.file=none --stacktrace)",
+      "Bash(zip -0 Samsung_Alarm_Package.zip app-debug.apk)",
+      "Bash(aapt dump badging app/build/outputs/apk/debug/app-debug.apk)",
+      "Bash(unzip -l app/build/outputs/apk/debug/app-debug.apk)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

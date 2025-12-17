@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.morningcall.bcalarm.HolidayManagerTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-12-16T01:07:30.052Z" hostname="VAN-201360-PC2" time="0.056">
+  <properties/>
+  <testcase name="testFixedHoliday" classname="com.morningcall.bcalarm.HolidayManagerTest" time="0.028"/>
+  <testcase name="testIgnoredHolidays" classname="com.morningcall.bcalarm.HolidayManagerTest" time="0.002"/>
+  <testcase name="testJurisdictionInheritance" classname="com.morningcall.bcalarm.HolidayManagerTest" time="0.02"/>
+  <testcase name="testDynamicHoliday_Thanksgiving" classname="com.morningcall.bcalarm.HolidayManagerTest" time="0.001"/>
+  <testcase name="testNextHoliday" classname="com.morningcall.bcalarm.HolidayManagerTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

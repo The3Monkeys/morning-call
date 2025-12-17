@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.morningcall.bcalarm.app-mergeReleaseResources-46:/values-watch-v21/values-watch-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\desmondchen\\.gradle\\caches\\8.13\\transforms\\bb1150512e7da6d2f07b07d0b31cf6d1\\transformed\\appcompat-1.6.1\\res\\values-watch-v21\\values-watch-v21.xml",
+                    "from": {
+                        "startLines": "2,6,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,271,499",
+                        "endLines": "5,9,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "266,494,724"
+                    }
+                }
+            ]
+        }
+    ]
+}

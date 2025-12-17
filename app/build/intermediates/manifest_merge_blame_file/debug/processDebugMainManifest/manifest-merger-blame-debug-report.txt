@@ -1,0 +1,235 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.morningcall.bcalarm"
+4    android:versionCode="1765924637"
+5    android:versionName="25.12.16.1437" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+11-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:5:5-79
+11-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:5:22-76
+12    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+12-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:6:5-74
+12-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:6:22-71
+13    <uses-permission android:name="android.permission.WAKE_LOCK" />
+13-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:7:5-68
+13-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:7:22-65
+14    <uses-permission android:name="android.permission.VIBRATE" />
+14-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:8:5-66
+14-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:8:22-63
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:9:5-77
+15-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:9:22-74
+16    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+16-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:10:5-81
+16-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:10:22-78
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+17-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:11:5-77
+17-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:11:22-74
+18    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+18-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:12:5-80
+18-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:12:22-77
+19    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+19-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:13:5-85
+19-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:13:22-82
+20    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+20-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:14:5-81
+20-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:14:22-78
+21    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+21-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:15:5-78
+21-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:15:22-75
+22
+23    <permission
+23-->[androidx.core:core:1.12.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\a8bd43f303c533a8a017dc1bdfefb89e\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+24        android:name="com.morningcall.bcalarm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+24-->[androidx.core:core:1.12.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\a8bd43f303c533a8a017dc1bdfefb89e\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+25        android:protectionLevel="signature" />
+25-->[androidx.core:core:1.12.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\a8bd43f303c533a8a017dc1bdfefb89e\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+26
+27    <uses-permission android:name="com.morningcall.bcalarm.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+27-->[androidx.core:core:1.12.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\a8bd43f303c533a8a017dc1bdfefb89e\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+27-->[androidx.core:core:1.12.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\a8bd43f303c533a8a017dc1bdfefb89e\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+28
+29    <application
+29-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:17:5-70:19
+30        android:allowBackup="true"
+30-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:18:9-35
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.12.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\a8bd43f303c533a8a017dc1bdfefb89e\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+32        android:dataExtractionRules="@xml/data_extraction_rules"
+32-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:19:9-65
+33        android:debuggable="true"
+34        android:extractNativeLibs="false"
+35        android:fullBackupContent="@xml/backup_rules"
+35-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:20:9-54
+36        android:icon="@mipmap/ic_launcher"
+36-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:21:9-43
+37        android:label="@string/app_name"
+37-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:22:9-41
+38        android:roundIcon="@mipmap/ic_launcher_round"
+38-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:23:9-54
+39        android:supportsRtl="true"
+39-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:24:9-35
+40        android:theme="@style/Theme.MorningCallBCAlarm" >
+40-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:25:9-56
+41        <activity
+41-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:28:9-37:20
+42            android:name="com.morningcall.bcalarm.MainActivity"
+42-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:29:13-41
+43            android:exported="true"
+43-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:30:13-36
+44            android:label="@string/app_name"
+44-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:31:13-45
+45            android:theme="@style/Theme.MorningCallBCAlarm" >
+45-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:32:13-60
+46            <intent-filter>
+46-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:33:13-36:29
+47                <action android:name="android.intent.action.MAIN" />
+47-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:34:17-69
+47-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:34:25-66
+48
+49                <category android:name="android.intent.category.LAUNCHER" />
+49-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:35:17-77
+49-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:35:27-74
+50            </intent-filter>
+51        </activity>
+52        <activity
+52-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:39:9-45:43
+53            android:name="com.morningcall.bcalarm.AlarmActivity"
+53-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:40:13-42
+54            android:exported="false"
+54-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:41:13-37
+55            android:launchMode="singleTop"
+55-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:42:13-43
+56            android:showOnLockScreen="true"
+56-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:43:13-44
+57            android:showWhenLocked="true"
+57-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:44:13-42
+58            android:turnScreenOn="true" />
+58-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:45:13-40
+59
+60        <receiver
+60-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:47:9-53:20
+61            android:name="com.morningcall.bcalarm.AlarmReceiver"
+61-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:48:13-42
+62            android:exported="false" >
+62-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:49:13-37
+63            <intent-filter>
+63-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:50:13-52:29
+64                <action android:name="android.intent.action.BOOT_COMPLETED" />
+64-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:51:17-79
+64-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:51:25-76
+65            </intent-filter>
+66        </receiver>
+67        <receiver
+67-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:55:9-62:20
+68            android:name="com.morningcall.bcalarm.BootReceiver"
+68-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:56:13-41
+69            android:exported="false" >
+69-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:57:13-37
+70            <intent-filter>
+70-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:58:13-61:29
+71                <action android:name="android.intent.action.BOOT_COMPLETED" />
+71-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:51:17-79
+71-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:51:25-76
+72                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+72-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:60:17-84
+72-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:60:25-81
+73            </intent-filter>
+74        </receiver>
+75
+76        <service
+76-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:64:9-68:61
+77            android:name="com.morningcall.bcalarm.AlarmService"
+77-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:65:13-41
+78            android:enabled="true"
+78-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:66:13-35
+79            android:exported="false"
+79-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:67:13-37
+80            android:foregroundServiceType="mediaPlayback" />
+80-->C:\Users\desmondchen\workspace\coding\morningcall\app\src\main\AndroidManifest.xml:68:13-58
+81
+82        <provider
+82-->[androidx.emoji2:emoji2:1.2.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\f0c0ba8ba30003795ef30ac3a3c84cfa\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+83            android:name="androidx.startup.InitializationProvider"
+83-->[androidx.emoji2:emoji2:1.2.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\f0c0ba8ba30003795ef30ac3a3c84cfa\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+84            android:authorities="com.morningcall.bcalarm.androidx-startup"
+84-->[androidx.emoji2:emoji2:1.2.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\f0c0ba8ba30003795ef30ac3a3c84cfa\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+85            android:exported="false" >
+85-->[androidx.emoji2:emoji2:1.2.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\f0c0ba8ba30003795ef30ac3a3c84cfa\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+86            <meta-data
+86-->[androidx.emoji2:emoji2:1.2.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\f0c0ba8ba30003795ef30ac3a3c84cfa\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+87-->[androidx.emoji2:emoji2:1.2.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\f0c0ba8ba30003795ef30ac3a3c84cfa\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+88                android:value="androidx.startup" />
+88-->[androidx.emoji2:emoji2:1.2.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\f0c0ba8ba30003795ef30ac3a3c84cfa\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\0011a8df2928b2fc861a97c0a5cc5ee5\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+90-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\0011a8df2928b2fc861a97c0a5cc5ee5\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+91                android:value="androidx.startup" />
+91-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\0011a8df2928b2fc861a97c0a5cc5ee5\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+94                android:value="androidx.startup" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+95        </provider>
+96
+97        <uses-library
+97-->[androidx.window:window:1.0.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\88b8b55d962b1109f8c67159a3ab0894\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+98            android:name="androidx.window.extensions"
+98-->[androidx.window:window:1.0.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\88b8b55d962b1109f8c67159a3ab0894\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+99            android:required="false" />
+99-->[androidx.window:window:1.0.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\88b8b55d962b1109f8c67159a3ab0894\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+100        <uses-library
+100-->[androidx.window:window:1.0.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\88b8b55d962b1109f8c67159a3ab0894\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+101            android:name="androidx.window.sidecar"
+101-->[androidx.window:window:1.0.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\88b8b55d962b1109f8c67159a3ab0894\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+102            android:required="false" />
+102-->[androidx.window:window:1.0.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\88b8b55d962b1109f8c67159a3ab0894\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+103
+104        <receiver
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+105            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+106            android:directBootAware="false"
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+107            android:enabled="true"
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+108            android:exported="true"
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+109            android:permission="android.permission.DUMP" >
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+110            <intent-filter>
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+111                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+112            </intent-filter>
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+114                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+115            </intent-filter>
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+117                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+118            </intent-filter>
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+120                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\desmondchen\.gradle\caches\8.13\transforms\fb63f1fa644f1b9d6aa4b15056f8b3fc\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+121            </intent-filter>
+122        </receiver>
+123    </application>
+124
+125</manifest>
