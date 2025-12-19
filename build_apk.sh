@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# Build script for BC Alarm APK
+# Build script for Morning Call Alarm APK
 # This script requires Android SDK to be installed
 
-echo "BC Alarm APK Builder"
+echo "Morning Call Alarm APK Builder"
 echo "===================="
 
 # Check if Android SDK is available

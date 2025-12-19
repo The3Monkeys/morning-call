@@ -8,11 +8,11 @@ android {
     def formattedVersionName = buildTime.format('yy.MM.dd.HHmm')
     def formattedVersionCode = (int) (buildTime.getTime() / 1000)
 
-    namespace 'com.morningcall.bcalarm'
+    namespace 'com.morningcall.alarm'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.morningcall.bcalarm"
+        applicationId "com.morningcall.alarm"
         minSdk 26
         targetSdk 34
         versionCode formattedVersionCode

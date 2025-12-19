@@ -1,8 +1,8 @@
 @echo off
-REM Build script for BC Alarm APK on Windows
+REM Build script for Morning Call Alarm APK on Windows
 REM This script requires Android SDK to be installed
 
-echo BC Alarm APK Builder
+echo Morning Call Alarm APK Builder
 echo ====================
 
 REM Check if Android SDK is available
